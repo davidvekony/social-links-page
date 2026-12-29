@@ -18,7 +18,7 @@ It is a single static page. The tech stack:
 
 ## Getting started
 
-Requirements: Node `>=26.13.0` and [Vite+](https://viteplus.dev/) with the global `vp` CLI (`curl -fsSL https://vite.plus | bash`). The project pins its own Vite+ toolchain in `devDependencies`, so `vp` picks it up automatically.
+Requirements: Node `>=26.15.1` and [Vite+](https://viteplus.dev/) with the global `vp` CLI (`curl -fsSL https://vite.plus | bash`). The project pins its own Vite+ toolchain in `devDependencies`, so `vp` picks it up automatically.
 
 ```bash
 vp install

@@ -23,7 +23,7 @@ Note: `astro check` covers `.astro` templates; Vite+ (= Oxlint + tsgolint) only 
 
 ## Dependencies
 
-- Node `>=26.13.0`. The floor exists because Node released security patches in 26.13.0. Vite+ excludes Node 25.
+- Node `>=26.15.1`. The minimum matches the Node.js version in the Vite+ 1.12.0 build image.
 - Vite+ is pinned in `devDependencies` (`vite-plus@1.12.0`); the global `vp` CLI delegates to it inside this project.
 - `pnpm-workspace.yaml` (pnpm 12 reads overrides only there — `package.json#overrides` is ignored):
   - aliases `vite` to `@voidzero-dev/vite-plus-core@8.4.5000` (Vite 8.4.5);
