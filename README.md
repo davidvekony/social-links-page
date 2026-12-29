@@ -18,7 +18,7 @@ It is a single static page. The tech stack:
 
 ## Getting started
 
-Requirements: Node `>=26.13.0` and [Vite+](https://viteplus.dev/) with the global `vp` CLI (`curl -fsSL https://vite.plus | bash`). The project pins its own Vite+ toolchain in `devDependencies`, so `vp` picks it up automatically.
+Requirements: Node `>=26.15.1` and [Vite+](https://viteplus.dev/) with the global `vp` CLI (`curl -fsSL https://vite.plus | bash`). The project pins its own Vite+ toolchain in `devDependencies`, so `vp` picks it up automatically.
 
 ```bash
 vp install
@@ -40,7 +40,7 @@ If you don't have the global `vp` CLI, run the same commands through pnpm: insta
 > `.npmrc` sets `shamefully-hoist=true`, which Astro requires for pnpm installs. Do not remove it — Vite+ drives pnpm underneath.
 
 > [!NOTE]
-> `pnpm-workspace.yaml` aliases `vite` to `@voidzero-dev/vite-plus-core@8.4.0` so the Astro toolchain and Vite+ share one Vite copy. It also pins `vitest` to `5.1.2`, the version bundled with Vite+ 1.9.0.
+> `pnpm-workspace.yaml` aliases `vite` to `@voidzero-dev/vite-plus-core@8.4.5000` so Astro and Vite+ share Vite 8.4.5. It also pins `vitest` to `5.1.2`, the version bundled with Vite+ 1.12.0.
 
 > [!IMPORTANT]
 > `sharp` is a direct dependency on purpose. Astro declares it as an optional peer, so pnpm never auto-installs it, and fresh installs would fail image generation without it.
@@ -60,7 +60,7 @@ public/           # Static assets (favicons)
 
 ## Docker
 
-The `Dockerfile` runs a multi-stage build: `vp install`, `vp run check`, and `vp run build` on the official `ghcr.io/voidzero-dev/vite-plus:1.9.0` image, then `dist/` is served by Caddy on port 80.
+The `Dockerfile` runs a multi-stage build: `vp install`, `vp run check`, and `vp run build` on the official `ghcr.io/voidzero-dev/vite-plus:1.12.0` image, then `dist/` is served by Caddy on port 80.
 
 ```bash
 docker build -t social-links-page .
